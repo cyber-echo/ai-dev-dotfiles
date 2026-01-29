@@ -1,0 +1,63 @@
+---
+alwaysApply: false
+---
+
+# Git Commit Message Rules
+
+This document defines the standard commit message format used across all git-related commands.
+
+## Format
+
+```
+<CHANGE-TYPE>: <message>
+```
+
+## Rules
+
+### CHANGE-TYPE
+
+- **Required**: Yes (mandatory)
+- **Default**: `feat`
+- **Allowed values**:
+  | Type | Description |
+  |------|-------------|
+  | `feat` | New feature |
+  | `fix` | Bug fix |
+  | `refactor` | Code refactoring |
+  | `styles` | Code style changes (formatting, etc.) |
+  | `docs` | Documentation changes |
+
+### Message
+
+- **Length**: Maximum 30 words
+- **Style**: Imperative mood (e.g., "add" not "added")
+- **Content**: Clear, specific description of changes
+
+## Prohibited Content
+
+The following content MUST NOT appear in commit messages:
+
+- AI-generated footers (e.g., "🤖 Generated with Claude Code")
+- Co-authored-by AI attribution (e.g., "Co-Authored-By: Claude")
+- Any references to AI assistants or tools that generated the code
+- Emojis (unless explicitly requested by user)
+
+Commit messages should appear as if written by a human developer.
+
+## Examples
+
+```
+feat: Make a maximum height for the CBS_SDK renderer
+```
+
+```
+fix: resolve incoming call notification issue
+```
+
+```
+refactor: extract common hooks to shared package
+```
+
+```
+docs: add /commit and /rebase commands
+```
