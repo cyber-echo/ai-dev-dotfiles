@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # =============================================================================
-# AI Plugin Installer
+# ai-dev-dotfiles Installer
 # 安装 Claude Code 和 Cursor 的 agents、skills、commands、rules 配置
 # =============================================================================
 
@@ -128,7 +128,7 @@ print_banner() {
     fi
     echo -e "${CYAN}"
     echo "╔═══════════════════════════════════════════════════════════════╗"
-    echo "║                    AI Plugin Installer                        ║"
+    echo "║                    ai-dev-dotfiles Installer                        ║"
     echo "║          Claude Code & Cursor Configuration Manager           ║"
     echo "╚═══════════════════════════════════════════════════════════════╝"
     echo -e "${NC}"
@@ -168,7 +168,7 @@ log_dry_run() {
 
 show_help() {
     cat << EOF
-${BOLD}AI Plugin Installer v${VERSION}${NC}
+${BOLD}ai-dev-dotfiles Installer v${VERSION}${NC}
 
 ${BOLD}USAGE${NC}
     install.sh [OPTIONS]
@@ -970,7 +970,7 @@ main() {
                 exit 0
                 ;;
             --version)
-                echo "AI Plugin Installer v${VERSION}"
+                echo "ai-dev-dotfiles Installer v${VERSION}"
                 exit 0
                 ;;
             *)

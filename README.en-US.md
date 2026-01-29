@@ -1,4 +1,4 @@
-# AI Plugin
+# ai-dev-dotfiles
 
 A collection of common AI configurations for Claude Code and Cursor, including agents, skills, commands, and rules.
 

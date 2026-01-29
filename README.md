@@ -1,4 +1,4 @@
-# AI Plugin
+# ai-dev-dotfiles
 
 Claude Code 和 Cursor 的通用 AI 配置集合，包括 agents、skills、commands 和 rules。
 
